@@ -1,0 +1,122 @@
+[
+ {
+  "q": "How much was art student John Pasche paid for the Rolling Stones tongue design in 1970?",
+  "options": [
+   "\u00a35",
+   "\u00a350",
+   "\u00a3500",
+   "\u00a35,000"
+  ],
+  "answer": 1,
+  "why": "He was paid \u00a350, per the V&A, which now holds the artwork.",
+  "section": "icons"
+ },
+ {
+  "q": "In the Beatles' 1963 merchandising deal, what share did the merchandising company propose to keep?",
+  "options": [
+   "10%",
+   "49%",
+   "50%",
+   "90%"
+  ],
+  "answer": 3,
+  "why": "Nicky Byrne proposed his company keep 90%, leaving 10% for NEMS and the Beatles, and Epstein accepted. It was raised to 49% in 1964.",
+  "section": "history"
+ },
+ {
+  "q": "What does 'Seltaeb', the Beatles' US merchandising company, spell backward?",
+  "options": [
+   "Liverpool",
+   "Beatles",
+   "Epstein",
+   "Abbey"
+  ],
+  "answer": 1,
+  "why": "Seltaeb is Beatles spelled backward.",
+  "section": "history"
+ },
+ {
+  "q": "Who drew the original painting that became Iron Maiden's Eddie?",
+  "options": [
+   "Storm Thorgerson",
+   "Derek Riggs",
+   "Hipgnosis",
+   "Peter Saville"
+  ],
+  "answer": 1,
+  "why": "Riggs says he painted it two years before he met the band.",
+  "section": "icons"
+ },
+ {
+  "q": "Steal Your Face began as what?",
+  "options": [
+   "An album cover",
+   "A mark to tell the Grateful Dead's road cases apart",
+   "A tattoo design",
+   "A festival logo"
+  ],
+  "answer": 1,
+  "why": "It was Owsley Stanley's idea for the band's road cases; Bob Thomas turned it into the skull and bolt.",
+  "section": "icons"
+ },
+ {
+  "q": "Who started Winterland Productions in 1974?",
+  "options": [
+   "Bill Graham with Dell and Dave Furano",
+   "Colonel Parker",
+   "Live Nation",
+   "The Grateful Dead"
+  ],
+  "answer": 0,
+  "why": "Dell Furano went into business with Bill Graham and, with his brother Dave, started Winterland.",
+  "section": "history"
+ },
+ {
+  "q": "At Madison Square Garden on July 19, 1986, what did the crowd hold up during 'My Adidas'?",
+  "options": [
+   "Lighters",
+   "Their sneakers",
+   "Tour shirts",
+   "Cardboard signs"
+  ],
+  "answer": 1,
+  "why": "The crowd lifted their sneakers on Run-DMC's Raising Hell tour.",
+  "section": "icons"
+ },
+ {
+  "q": "Who designed the Ramones' presidential seal logo?",
+  "options": [
+   "Arturo Vega",
+   "Shepard Fairey",
+   "Raymond Pettibon",
+   "Jamie Reid"
+  ],
+  "answer": 0,
+  "why": "Arturo Vega, the band's creative director.",
+  "section": "icons"
+ },
+ {
+  "q": "By 2017, what did Dell Furano tell Billboard top acts grossed in merch per head?",
+  "options": [
+   "$1 to $2",
+   "$5",
+   "$15 to $20",
+   "$50"
+  ],
+  "answer": 2,
+  "why": "Many artists grossed more than $10 a head and top acts $15 to $20, he said.",
+  "section": "history"
+ },
+ {
+  "q": "What was the Kiss Kasket?",
+  "options": [
+   "A guitar case",
+   "A coffin sold as official Kiss merchandise",
+   "A lunchbox",
+   "A stage prop"
+  ],
+  "answer": 1,
+  "why": "A coffin sold off the band's website; Dimebag Darrell Abbott was buried in one.",
+  "section": "shenanigans"
+ }
+]

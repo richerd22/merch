@@ -1,0 +1,128 @@
+[
+ {
+  "name": "Screen printing",
+  "era": "20th century to now",
+  "what": "Ink pushed through a mesh stencil, one screen per color; vendors usually cap designs at nine colors.",
+  "why": "Suits bulk runs of simple, bold designs.",
+  "source_url": "https://www.printful.com/uk/blog/dtg-vs-screen-printing"
+ },
+ {
+  "name": "Plastisol ink",
+  "era": "Classic tour-tee ink",
+  "what": "The ink of traditional screen printing; plastisol transfers allow Pantone matching and specialty finishes such as neon and glow-in-the-dark.",
+  "why": "Described by a transfer supplier as having a soft, vintage feel.",
+  "source_url": "https://blog.stahls.com/plastisol-vs-water-based-ink-transfers-whats-the-difference/"
+ },
+ {
+  "name": "Water-based ink",
+  "era": "Modern",
+  "what": "Ink for transfers that can be screen printed or printed digitally; DTG also uses water-based ink.",
+  "why": "Described by a transfer supplier as typically more eco-friendly than plastisol.",
+  "source_url": "https://blog.stahls.com/plastisol-vs-water-based-ink-transfers-whats-the-difference/"
+ },
+ {
+  "name": "DTG",
+  "era": "Current",
+  "what": "Water-based ink sprayed onto a pretreated garment, cured in a conveyor dryer.",
+  "why": "No setup and no minimum at some vendors; suits webstore one-offs and detailed art.",
+  "source_url": "https://www.printful.com/uk/blog/dtg-vs-screen-printing"
+ },
+ {
+  "name": "DTF",
+  "era": "Current",
+  "what": "A transfer printed onto film, then heat-pressed onto the shirt.",
+  "why": "Full-color, fine-detail prints at low temperatures, with low minimum orders.",
+  "source_url": "https://blog.stahls.com/plastisol-vs-water-based-ink-transfers-whats-the-difference/"
+ },
+ {
+  "name": "Print-on-demand",
+  "era": "Current",
+  "what": "A shirt printed only once someone orders it.",
+  "why": "No inventory to hold; also a common channel for counterfeit merch.",
+  "source_url": "https://www.musicbusinessworldwide.com/why-lawsuits-over-counterfeit-merch-are-on-the-rise/"
+ },
+ {
+  "name": "Gildan",
+  "era": "1946 to now",
+  "what": "Montreal-founded blank maker; owns Anvil, Comfort Colors, Alstyle, the American Apparel brand and HanesBrands.",
+  "why": "Several of the main blank labels now sit under one parent.",
+  "source_url": "https://gildancorp.com/en/company/our-story/"
+ },
+ {
+  "name": "Comfort Colors",
+  "era": "50 years as of 2025",
+  "what": "Garment-dyed blanks: shirts made ready for dyeing are dyed in-house for a washed-out look; owned by Gildan since 2015.",
+  "why": "Gildan bought it for about $100 million in 2015 to add a vintage garment-dye line.",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0001061894/000106189415000004/exhibit99_1.htm"
+ },
+ {
+  "name": "Hanes Beefy-T",
+  "era": "1975 to now",
+  "what": "Heavyweight 6-ounce ringspun cotton tee.",
+  "why": "Built to be decorated, says Hanesbrands.",
+  "source_url": "https://www.ppai.org/media-hub/hanes-celebrates-50-years-of-the-beefy-t/"
+ },
+ {
+  "name": "Fruit of the Loom",
+  "era": "1851 name; blanks from the 1970s",
+  "what": "Name dates to 1851; Union Underwear supplied blank tees to the screen-print market from the 1970s.",
+  "why": "Common blank on '70s and '80s band tees.",
+  "source_url": "https://www.fundinguniverse.com/company-histories/fruit-of-the-loom-inc-history"
+ },
+ {
+  "name": "Bella+Canvas",
+  "era": "Early 1990s roots to now",
+  "what": "Blank brand that says its founders were screen printers who made merch.",
+  "why": "Has designed merch blanks for nearly 30 years, by its own account.",
+  "source_url": "https://www.bellacanvas.com/press-release-sanmar-acquires-bella-canvas/"
+ },
+ {
+  "name": "Tultex",
+  "era": "1926 to now",
+  "what": "Virginia knitter founded 1926; Chapter 11 in 1999; revived in the 2000s as a decorator blank; sold exclusively by S&S since S&S bought TSC Apparel in 2021.",
+  "why": "Vintage-era tag that is also a current blank.",
+  "source_url": "https://members.asicentral.com/news/industry-news/november-2026/tultex-celebrates-its-centennial/"
+ },
+ {
+  "name": "Anvil",
+  "era": "Acquired by Gildan 2012",
+  "what": "Blank brand acquired by Gildan in 2012.",
+  "why": "Bought by Gildan along with the remaining 50% of CanAm Yarns.",
+  "source_url": "https://gildancorp.com/en/company/our-story/"
+ },
+ {
+  "name": "American Apparel",
+  "era": "Acquired by Gildan 2017",
+  "what": "Brand (not the company) acquired by Gildan in 2017.",
+  "why": "One of the labels Gildan consolidated, alongside Anvil, Comfort Colors, Alstyle and Hanes.",
+  "source_url": "https://gildancorp.com/en/company/our-story/"
+ },
+ {
+  "name": "Screen Stars",
+  "era": "1970s to 1980s",
+  "what": "Blank label common on '70s to late '80s tees, often 50/50.",
+  "why": "Dating marker for vintage tees.",
+  "source_url": "https://hypebeast.com/2020/10/vintage-band-tees-where-to-buy-invest-modern-matter"
+ },
+ {
+  "name": "50/50 blend",
+  "era": "1970s to late 1980s",
+  "what": "Half cotton, half polyester.",
+  "why": "Era marker on vintage tees.",
+  "source_url": "https://hypebeast.com/2020/10/vintage-band-tees-where-to-buy-invest-modern-matter"
+ },
+ {
+  "name": "Single-stitch construction",
+  "era": "1980s to early 1990s",
+  "what": "One row of stitching at the sleeve and hem.",
+  "why": "Dating clue, not proof.",
+  "source_url": "https://hypebeast.com/2020/10/vintage-band-tees-where-to-buy-invest-modern-matter"
+ },
+ {
+  "name": "Licensed tour makers (Brockum, Winterland, NICE MAN, GEM, GIANT)",
+  "era": "Vintage era",
+  "what": "Licensed tee makers whose copyright lines appear under tour graphics.",
+  "why": "The tag should match the print's copyright line.",
+  "source_url": "https://hypebeast.com/2020/10/vintage-band-tees-where-to-buy-invest-modern-matter"
+ }
+]

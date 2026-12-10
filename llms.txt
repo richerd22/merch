@@ -1,0 +1,47 @@
+# The Merch: the band t-shirt economy - tour merch, venue merch cuts, bootlegs, vintage band tees and iconic merch
+
+> An independent, cited field guide to music merchandise: the history, iconic pieces, the merch table, venue merch cuts, how a shirt is made, bootlegs, vintage band tees, fashion and the shenanigans.
+
+Independent cited field guide, 15,161 words, 105 sources, updated December 2026. Independent. Not affiliated with any artist, brand, venue, promoter or merch company. Logos belong to their owners. General information, not legal advice.
+
+## Sections
+- [From Elvis badges to the tour shirt](https://merch.cold.fyi/history/): Colonel Tom Parker turned Elvis Presley into a product line in 1956, and the line reportedly grossed $22 million before the year was out. The Beatles followed with the deal the business still warns about, handing 90% of their merchandising money to the man who ran it. In the 1970s the tour T-shirt went from a sideline sold out of a corner to a business of its own, and the Grateful Dead became the first band whose shirts sold in stores. By 2017 merch was worth 10 to 35% of a touring artist's revenue.
+- [The icons](https://merch.cold.fyi/icons/): Several of the most famous pieces of band merch started as small jobs. A student got £50 for the Rolling Stones tongue, a painting made before its artist ever met the band became Iron Maiden's Eddie, and the Ramones' creative director designed a shirt the band did not want to sell, which then outsold their records. Others came from a borrowed image (Joy Division's pulse lines), a sneaker held over a crowd (Run-DMC), a smiley face that ended up in a lawsuit from 2018 to 2024 (Nirvana) and a band that would license anything, coffins included (Kiss).
+- [The merch table](https://merch.cold.fyi/table/): At most shows the shirts get sold one of three ways: by venue staff or a company the venue licenses, by a seller the band brings, or on terms the promoter negotiates. Some acts sign with a merch company that makes and sells the goods and pays the artist a royalty, sometimes against an advance. Whoever stands behind the table, the merch percentage is written into each show's contract.
+- [The venue merch cut](https://merch.cold.fyi/cut/): A merch cut is the share of an artist's merch sales that a venue or promoter keeps. Billboard described 20 to 25% as standard in the US in 2024, and one artist's 2023 account put a single venue's total at 41% once card fees and tax were added. Since 2022, artist groups in the UK and US have built lists of venues that take nothing, and in 2023 Live Nation dropped the fee at its participating US clubs.
+- [What a band makes from merch](https://merch.cold.fyi/money/): The best recent numbers come from one merch point-of-sale company: $10.24 spent per head in 2025, a $37 average t-shirt, and $6,342 in average nightly merch revenue at shows under 1,500 capacity in 2024. Surveys of musicians tell a smaller story, with merch about 2% of US musicians' income in a 2012 study. Big tours sit in a different universe: Billboard has cited a reported $200 million in merch for the Eras Tour.
+- [How a band shirt gets made](https://merch.cold.fyi/making/): Almost every band shirt starts as a **blank**, an undecorated tee bought from a small group of mills, and more and more of those labels belong to one company founded in Montreal. Big runs of simple art still go through a screen, one color at a time. Digital printing (DTG and DTF) handles the small runs, the webstore one-offs and the art with too many colors to screen. Since 2025, import tariffs have pushed on the price of the shirt before any ink touches it.
+- [Bootlegs and the parking lot](https://merch.cold.fyi/bootlegs/): Unofficial band shirts are as old as official ones, and for decades the Grateful Dead parking lot was the best-known open-air market for them. Tours now answer the curbside trade with emergency federal court orders that let police, and sometimes the merch company's own agents, seize unlicensed goods near the venue from sellers nobody can name in advance. Online, the fight moved to print-on-demand stores and marketplaces, with artists suing hundreds of storefronts at a time and, lately, Temu. Meanwhile fashion and pop stars spent the late 2010s selling official shirts designed to look bootleg.
+- [Vintage band tees](https://merch.cold.fyi/vintage/): An old band shirt is worth what its band, its era and its condition say it is, and dealers date one from the stitching, the tag, the blank and the copyright line printed under the art. None of those clues is proof alone, because fakers now print on single-stitch blanks too. The auction record belongs to a 1967 Grateful Dead shirt sold at Sotheby's in October 2021 for $17,640, or about $19,300 with fees. Most collectible band tees, by dealers' 2020 estimates, sell for hundreds of dollars, not thousands.
+- [When the band tee became fashion](https://merch.cold.fyi/fashion/): Around 2012 the band tee left the merch table and walked into the luxury store, then the mall, then the fast-fashion rail, where an $18 Metallica shirt could undercut the band's own webstore. Artists answered with shrugs, cease and desist letters, parody shirts and pop-up shops of their own. Meanwhile merch got so tied to album sales that Billboard spent 2019 to 2023 rewriting its rules on whether a hoodie can help a record reach No. 1.
+- [The shenanigans](https://merch.cold.fyi/shenanigans/): Bands have put their names on coffins, colanders, strollers, credit cards and a body pillow shaped like a chicken nugget. They have also misspelled a tour name, a host city and the word "you're," and one misprint went on eBay at eight times its table price. And a few have met their bootleggers with a joke rather than a lawyer.
+
+## Tools and data
+- Iconic band merch: the shirts, logos and pieces everyone knows: https://merch.cold.fyi/pieces/ (data https://merch.cold.fyi/icons.json)
+- Venue merch cuts and merch policies: what has been reported: https://merch.cold.fyi/cuts/ (data https://merch.cold.fyi/cuts.json)
+- How band merch is made: blanks, inks and printing methods: https://merch.cold.fyi/blanks/ (data https://merch.cold.fyi/blanks.json)
+- The weirdest band merch and merch shenanigans: https://merch.cold.fyi/oddities/ (data https://merch.cold.fyi/oddities.json)
+- https://merch.cold.fyi/sections.json, https://merch.cold.fyi/sources.json, https://merch.cold.fyi/timeline.json
+- Everything on one page: https://merch.cold.fyi/all/
+
+## Sister guides
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag
