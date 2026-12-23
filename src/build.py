@@ -281,6 +281,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -430,7 +431,7 @@ def hub():
 <p class="dek">The shirt costs less than the drink and outlives the band. Elvis badges to Eras Tour hoodies: who makes merch, who takes a cut at the door, how a tee gets printed, the bootleggers in the parking lot, the vintage dealers counting stitches and the stranger things bands have sold.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start at the table</a><a href="/pieces/">Iconic pieces</a><a href="/oddities/">The oddities</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
