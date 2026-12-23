@@ -294,7 +294,7 @@ WORDS = sum(s["words"] for s in sections) + len(re.sub(r"<[^>]+>", " ", lede_htm
 # ------------------------------------------------------------ shell
 CSS = open(os.path.join(HERE, "style.css"), encoding="utf-8").read()
 JS = open(os.path.join(HERE, "app.js"), encoding="utf-8").read()
-FONTS = [('Anton', 400, 'normal', 'anton-latin-400-normal')]
+FONTS = [('Anton', 400, 'normal', 'anton-latin-400-normal'), ('Source Serif 4', 400, 'normal', 'source-serif-4-latin-400-normal'), ('Source Serif 4', 400, 'italic', 'source-serif-4-latin-400-italic'), ('Source Serif 4', 600, 'normal', 'source-serif-4-latin-600-normal'), ('IBM Plex Mono', 400, 'normal', 'ibm-plex-mono-latin-400-normal'), ('IBM Plex Mono', 600, 'normal', 'ibm-plex-mono-latin-600-normal')]
 FONT_CSS = "".join(f"@font-face{{font-family:'{f}';font-style:{st};font-weight:{w};font-display:swap;src:url(/fonts/{fn}.woff2) format('woff2')}}" for f, w, st, fn in FONTS)
 STAMP = datetime.date.fromisoformat(os.environ.get("MERCH_UPDATED", PUBLISHED))
 UPDATED = STAMP.strftime("%B %Y")
