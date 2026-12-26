@@ -1,0 +1,110 @@
+{
+ "name": "The Merch",
+ "titles": {
+  "cut": "What a venue merch cut is, and which venues dropped it",
+  "fashion": "How the band tee became fashion: H&M, Kardashians, tour drops",
+  "history": "Band merch history: Elvis, the Beatles, the tour T-shirt",
+  "icons": "Iconic band logos and shirts: the tongue, Eddie, the smiley",
+  "money": "How much money bands make from merch",
+  "shenanigans": "The weirdest band merch: Kiss coffins, typos, bootleg jokes",
+  "table": "How a merch table works, and who runs it",
+  "vintage": "Vintage band tees: dating, prices and spotting fakes",
+  "making": "How a band T-shirt is made: blanks, screen print, DTG",
+  "bootlegs": "Bootleg band shirts, parking lots and seizure orders"
+ },
+ "noticed": [
+  [
+   "The shirt cost more than the ticket",
+   "/money/#how-much-is-a-band-t-shirt-at-a-concert"
+  ],
+  [
+   "The guy outside sells them for $10",
+   "/bootlegs/#where-did-bootleg-band-shirts-start"
+  ],
+  [
+   "She's wearing it and can't name a song",
+   "/fashion/#is-it-okay-to-wear-a-band-shirt-if-you-don-t-know-the-band"
+  ],
+  [
+   "H&M sells Metallica now",
+   "/fashion/#why-does-h-amp-m-sell-metallica-shirts"
+  ],
+  [
+   "There's a tongue on it",
+   "/icons/#who-designed-the-rolling-stones-tongue"
+  ],
+  [
+   "Those wavy lines on every shirt",
+   "/icons/#where-does-the-unknown-pleasures-image-come-from"
+  ],
+  [
+   "You can be buried in it",
+   "/shenanigans/#can-you-really-be-buried-in-a-kiss-coffin"
+  ],
+  [
+   "The tour dates are misspelled",
+   "/shenanigans/#what-are-the-worst-merch-typos"
+  ],
+  [
+   "The venue took a slice",
+   "/cut/#how-much-do-venues-take-from-merch-sales"
+  ],
+  [
+   "This old one's worth something",
+   "/vintage/#how-do-dealers-date-a-vintage-band-tee"
+  ],
+  [
+   "The print cracked",
+   "/making/#plastisol-or-water-based-ink"
+  ],
+  [
+   "The line was two hours",
+   "/fashion/#how-long-are-the-lines-for-festival-and-stadium-merch"
+  ]
+ ],
+ "headings": {
+  "bootlegs": {
+   "do-courts-ever-say-no": "Do courts ever refuse merch seizure orders?"
+  },
+  "cut": {
+   "what-has-changed-since-2023": "What has changed with merch cuts since 2023?"
+  },
+  "table": {
+   "who-runs-merch-for-bigger-acts": "Who runs merch for bigger bands?"
+  },
+  "history": {
+   "how-big-did-merch-get": "How big did band merch get?"
+  }
+ },
+ "also": {
+  "icons": {
+   "where-does-the-unknown-pleasures-image-come-from": "joy division lines waves mountains"
+  }
+ },
+ "nextdoor": {
+  "cut": [
+   {
+    "at": "how-much-do-venues-take-from-merch-sales",
+    "name": "The Run",
+    "url": "https://run.cold.fyi/merch/#why-do-venues-take-a-cut-of-merch",
+    "text": "Why do venues take a cut of merch?"
+   }
+  ],
+  "bootlegs": [
+   {
+    "at": "where-did-bootleg-band-shirts-start",
+    "name": "The Flyer",
+    "url": "https://flyer.cold.fyi/punk/#why-were-punk-flyers-photocopied",
+    "text": "Why were punk flyers photocopied?"
+   }
+  ],
+  "icons": [
+   {
+    "at": "where-does-the-unknown-pleasures-image-come-from",
+    "name": "The Flyer",
+    "url": "https://flyer.cold.fyi/psychedelic/#where-did-skeleton-and-roses-come-from",
+    "text": "Where did Skeleton and Roses come from?"
+   }
+  ]
+ }
+}
