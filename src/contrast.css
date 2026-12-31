@@ -1,0 +1,12 @@
+/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .mast .nm{color:#db4b35}}:root[data-theme="light"] .mast .nm{color:#db4b35}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) sup a{color:#c52f18}}:root[data-theme="light"] sup a{color:#c52f18}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .tracks .sl{color:#db4b35}}:root[data-theme="light"] .tracks .sl{color:#db4b35}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .tracks a:not(.on) .tn{color:#db4b35}}:root[data-theme="light"] .tracks a:not(.on) .tn{color:#db4b35}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .foot-in .k{color:#db4b35}}:root[data-theme="light"] .foot-in .k{color:#db4b35}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .foot .k{color:#db4b35}}:root[data-theme="light"] .foot .k{color:#db4b35}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .readmeta .tn{color:#c52f18}}:root[data-theme="light"] .readmeta .tn{color:#c52f18}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .primary{background-color:#d13e23}}:root[data-theme="dark"] .primary{background-color:#d13e23}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tracks a.on .tn{color:#1f1f1f}}:root[data-theme="dark"] .tracks a.on .tn{color:#1f1f1f}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tracks a.on .tt{color:#1f1f1f}}:root[data-theme="dark"] .tracks a.on .tt{color:#1f1f1f}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tracks a.on .td{color:#1f1f1f}}:root[data-theme="dark"] .tracks a.on .td{color:#1f1f1f}

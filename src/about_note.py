@@ -150,3 +150,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# always last
+if __name__ == "__main__":
+    import polish; polish.main()
